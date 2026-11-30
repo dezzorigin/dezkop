@@ -5,7 +5,7 @@ import java.util.ArrayList;
 /**
  * Driver untuk akun Admin — mengendalikan semua urusan admin.
  *
- * <p>Sesuai class diagram UAS: {@code akun : Admin},
+ * <p>Sesuai class diagram: {@code akun : Admin},
  * {@code listBarang : ListBarang}, dan
  * {@code listTransaksi : ArrayList<Transaksi>}.</p>
  *
