@@ -61,10 +61,28 @@ public class Main {
      */
     public static void main(String[] args) {
         DataStore.inisialisasi();
+        // Nimbus: tampilan widget modern bawaan JDK (tombol membulat,
+        // field/tabel lebih halus) — ganti Look & Feel sistem yang
+        // tampilannya kaku ala Windows 7. Tanpa dependensi eksternal.
+        boolean nimbus = false;
         try {
-            UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+            for (UIManager.LookAndFeelInfo info
+                    : UIManager.getInstalledLookAndFeels()) {
+                if ("Nimbus".equals(info.getName())) {
+                    UIManager.setLookAndFeel(info.getClassName());
+                    nimbus = true;
+                    break;
+                }
+            }
         } catch (Exception e) {
-            System.err.println("Look and feel sistem tidak tersedia, pakai default.");
+            System.err.println("Nimbus tidak tersedia: " + e.getMessage());
+        }
+        if (!nimbus) {
+            try {
+                UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+            } catch (Exception e) {
+                System.err.println("Look and feel sistem tidak tersedia, pakai default.");
+            }
         }
         Main app = new Main();
         SwingUtilities.invokeLater(app::login);

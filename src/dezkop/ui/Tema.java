@@ -131,8 +131,24 @@ public final class Tema {
         if (gambar == null) {
             gambar = gambarPengganti(namaFile, lebar, tinggi);
         }
-        Image skala = gambar.getScaledInstance(lebar, tinggi, Image.SCALE_SMOOTH);
-        return new ImageIcon(skala);
+        // Render skala SECARA SINKRON ke BufferedImage. Jangan pakai hasil
+        // getScaledInstance langsung sebagai ImageIcon: gambar itu dimuat
+        // async, sehingga JLabel melayout dengan ukuran 0px sebelum gambar
+        // selesai dimuat dan kartu katalog jadi gepeng/ketiban (terbukti
+        // 30 Nov 2026: baris pertama katalog tampil tanpa gambar + nama
+        // harga ketiban teks). drawImage dari BufferedImage sudah sinkron.
+        BufferedImage hasil = new BufferedImage(lebar, tinggi,
+                BufferedImage.TYPE_INT_ARGB);
+        Graphics2D g2 = hasil.createGraphics();
+        g2.setRenderingHint(RenderingHints.KEY_INTERPOLATION,
+                RenderingHints.VALUE_INTERPOLATION_BILINEAR);
+        g2.setRenderingHint(RenderingHints.KEY_RENDERING,
+                RenderingHints.VALUE_RENDER_QUALITY);
+        g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING,
+                RenderingHints.VALUE_ANTIALIAS_ON);
+        g2.drawImage(gambar, 0, 0, lebar, tinggi, null);
+        g2.dispose();
+        return new ImageIcon(hasil);
     }
 
     /**

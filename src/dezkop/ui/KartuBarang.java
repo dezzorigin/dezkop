@@ -56,6 +56,8 @@ public class KartuBarang extends JPanel {
         gambar.setHorizontalAlignment(SwingConstants.CENTER);
         gambar.setBackground(Tema.CREAM);
         gambar.setOpaque(true);
+        // Ukuran eksplisit: jaga layout kartu tetap utuh apa pun kondisi gambar.
+        gambar.setPreferredSize(new Dimension(300, 220));
         add(gambar, BorderLayout.NORTH);
 
         JPanel isi = new JPanel();
