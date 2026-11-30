@@ -5,7 +5,7 @@ import java.util.ArrayList;
 /**
  * Driver untuk akun Customer — mengendalikan alur belanja pelanggan.
  *
- * <p>Sesuai class diagram UAS: {@code akun : Customer},
+ * <p>Sesuai class diagram: {@code akun : Customer},
  * {@code transaksi : Transaksi} (transaksi aktif/terakhir pelanggan), dan
  * {@code barang : ListBarang} (katalog yang dilihat pelanggan).</p>
  *
