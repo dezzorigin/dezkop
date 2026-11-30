@@ -1,6 +1,6 @@
 dezkop! — DAFTAR BARANG YANG DIJUAL
 Toko: dezkop! (Cold Brew Kopi Arabika Gayo)
-UAS Praktikum PBO Kelas A — Nabil Aulia Dika (250810701100090, Solo)
+Nabil Aulia Dika
 
 File ini terkoneksi dengan database toko: data/barang.csv
 (Setiap baris di bawah = satu baris di data/barang.csv, dibaca langsung oleh aplikasi.)
