@@ -7,7 +7,7 @@ import java.util.ArrayList;
 /**
  * Transaksi — satu pesanan pelanggan dari checkout.
  *
- * <p>Sesuai class diagram UAS: {@code akun : Customer} dan
+ * <p>Sesuai class diagram: {@code akun : Customer} dan
  * {@code barang : ArrayList<Barang>}. Ditambah ID, tanggal, status
  * (MENUNGGU / DITERIMA / DITOLAK), dan metode {@link Pembayaran} yang
  * dipilih saat checkout (langkah 4–5 alur aplikasi).</p>
