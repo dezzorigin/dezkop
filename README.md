@@ -1,9 +1,7 @@
 # dezkop! — Cold Brew Kopi Gayo
 
-Toko online cold brew kopi Arabika Gayo dalam kaleng. Dibangun untuk **UAS Praktikum PBO
-Kelas A** (aslab Muhammad Hafidz) — sistem perbelanjaan online dengan Java + GUI,
-mengikuti class diagram minimum di PDF tugas. Solo oleh **Nabil Aulia Dika
-(250810701100090)**.
+Toko online cold brew kopi Arabika Gayo dalam kaleng. Sistem perbelanjaan online dengan Java + GUI — katalog, keranjang, checkout,
+dan manajemen pesanan admin. Dibangun oleh **Nabil Aulia Dika**.
 
 > Brand **dezkop!** dibaca "dez kopi" — tanda seru adalah huruf `i` terbalik.
 
@@ -96,7 +94,7 @@ dezkop/
 ├── assets/                # Gambar produk (PNG, hasil generate)
 ├── data/                  # "Database" CSV (dibuat otomatis saat pertama jalan)
 │   ├── barang.csv / akun.csv / transaksi.csv / invoice.csv
-├── file.txt               # Daftar barang (untuk submission Classroom)
+├── file.txt               # Daftar barang yang dijual (database: data/barang.csv)
 ├── run.sh / run.bat
 └── README.md
 ```
@@ -125,9 +123,8 @@ yang diambil bahasa visualnya, bukan efek WebGL/3D (tidak bisa di Java GUI).
   dan `IOException` di UI dan DataStore.
 - **Javadoc** di semua class dan method publik.
 
-## Keputusan yang diambil (ambiguitas di spek)
+## Keputusan desain
 
-- **Tenggat**: Classroom 10 Des 2026 10.00 yang dipakai (PDF bilang 11.00).
 - **Field invoice**: dipakai nama diagram, `invoiceSelesai` di Customer
   (PDF langkah 7 bilang `transaksiSelesai`).
 - **Barang**: diagram tidak memberi atribut — ditentukan sendiri
@@ -151,6 +148,5 @@ Smoke test memakai folder `data-test/` terpisah agar tidak mengotori data toko.
 
 ## Catatan
 
-- Versi **website** dezkop! (di sanalah 3D/WebGL bisa hidup) dibuat setelah UAS
-  selesai — bukan bagian dari submission ini.
-- Password demo di atas hanya untuk keperluan UAS; ganti sebelum dipakai serius.
+- Versi **website** dezkop! (di sanalah 3D/WebGL bisa hidup) masih dalam rencana.
+- Password demo di atas hanya untuk demo; ganti sebelum dipakai serius.
