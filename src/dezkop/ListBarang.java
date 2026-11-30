@@ -5,7 +5,7 @@ import java.util.ArrayList;
 /**
  * ListBarang — wadah katalog barang (collection).
  *
- * <p>Sesuai class diagram UAS: {@code barang : ArrayList<Barang>}.</p>
+ * <p>Sesuai class diagram: {@code barang : ArrayList<Barang>}.</p>
  *
  * @author Nabil Aulia Dika (solo)
  * @version 1.0
