@@ -42,6 +42,7 @@ public class CustomerFrame extends JFrame {
     private final CardLayout kartu = new CardLayout();
     private final JPanel panelKartu = new JPanel(kartu);
     private final JPanel gridPanel = new JPanel(new GridLayout(0, 3, 16, 16));
+    private JScrollPane scrollGrid;
     private final JLabel lblStatus = new JLabel("Selamat datang di dezkop!");
     private final JButton btnKeranjang = new JButton("KERANJANG (0)");
 
@@ -140,7 +141,7 @@ public class CustomerFrame extends JFrame {
 
         gridPanel.setBackground(Tema.CREAM);
         gridPanel.setBorder(BorderFactory.createEmptyBorder(8, 16, 16, 16));
-        JScrollPane scrollGrid = new JScrollPane(gridPanel);
+        scrollGrid = new JScrollPane(gridPanel);
         scrollGrid.getVerticalScrollBar().setUnitIncrement(16);
         // Filter di atas, grid mengisi sisa ruang.
         JPanel tengah = new JPanel(new BorderLayout());
@@ -309,6 +310,10 @@ public class CustomerFrame extends JFrame {
         }
         gridPanel.revalidate();
         gridPanel.repaint();
+        // Kembali ke atas grid: viewport kadang terbuka di tengah (baris
+        // pertama kepotong), jadi paksa ke posisi atas setelah layout.
+        javax.swing.SwingUtilities.invokeLater(() ->
+                scrollGrid.getViewport().setViewPosition(new java.awt.Point(0, 0)));
     }
 
     /** Memperbarui angka di tombol keranjang. */
