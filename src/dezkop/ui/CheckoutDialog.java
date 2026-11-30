@@ -44,7 +44,7 @@ public class CheckoutDialog extends JDialog {
 
     private static final long serialVersionUID = 1L;
 
-    /** Rekening toko per bank (rekening demo untuk UAS). */
+    /** Rekening toko per bank (rekening demo). */
     private static final Map<String, String> REKENING = new LinkedHashMap<>();
 
     static {
