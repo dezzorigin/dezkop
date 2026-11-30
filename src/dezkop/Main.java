@@ -7,7 +7,7 @@ import javax.swing.UIManager;
 /**
  * Main — titik masuk aplikasi dezkop!.
  *
- * <p>Sesuai class diagram UAS: field {@code akun : Akun} dan
+ * <p>Sesuai class diagram: field {@code akun : Akun} dan
  * {@code driverAkun : Driver}, serta method {@code login : void} di
  * compartment terpisah. Alur: inisialisasi data → tampilkan jendela login →
  * setelah login berhasil, buat Driver yang sesuai (AdminDriver atau
