@@ -7,7 +7,7 @@ import java.util.Map;
 /**
  * Keranjang belanja pelanggan.
  *
- * <p>Sesuai class diagram UAS: {@code barang : ArrayList<Barang>}.
+ * <p>Sesuai class diagram: {@code barang : ArrayList<Barang>}.
  * Satu salinan barang di list = 1 unit; membeli 3 unit berarti barang yang
  * sama muncul 3 kali. Method {@link #getItemUnik()} mengelompokkan salinan
  * menjadi pasangan barang-jumlah untuk ditampilkan di UI.</p>
