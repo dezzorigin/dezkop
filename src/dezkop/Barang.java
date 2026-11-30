@@ -5,7 +5,7 @@ import java.util.Objects;
 /**
  * Barang yang dijual di dezkop! — satu produk di katalog.
  *
- * <p>Sesuai class diagram UAS, box Barang hanya berisi nama (tanpa atribut
+ * <p>Sesuai class diagram, box Barang hanya berisi nama (tanpa atribut
  * bawaan), jadi atribut ditentukan sendiri: ID, nama, harga, stok, deskripsi,
  * dan spec-ticket (proses seduh, biji, gula, ukuran) ala referensi Twoway,
  * plus nama file gambar dan kategori untuk filter rasa.</p>
