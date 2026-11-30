@@ -5,7 +5,7 @@ import java.util.ArrayList;
 /**
  * Akun Customer (pelanggan) dezkop!.
  *
- * <p>Sesuai class diagram UAS: {@code keranjang : Keranjang} dan
+ * <p>Sesuai class diagram: {@code keranjang : Keranjang} dan
  * {@code invoiceSelesai : ArrayList<Invoice>} — invoice masuk ke daftar ini
  * setelah transaksi diterima admin (langkah 7 alur aplikasi).</p>
  *
