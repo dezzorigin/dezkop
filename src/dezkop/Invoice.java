@@ -6,7 +6,7 @@ import java.time.format.DateTimeFormatter;
 /**
  * Invoice — bukti pembayaran yang tercetak setelah transaksi diterima admin.
  *
- * <p>Sesuai class diagram UAS: {@code transaksi : Transaksi} dan
+ * <p>Sesuai class diagram: {@code transaksi : Transaksi} dan
  * {@code pembayaran : Pembayaran}. Invoice dibuat oleh
  * {@link AdminDriver#terimaTransaksi(Transaksi)} dan masuk ke daftar
  * {@code invoiceSelesai} milik pelanggan (langkah 7 alur aplikasi).</p>
