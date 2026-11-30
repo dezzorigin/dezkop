@@ -1,0 +1,5 @@
+out/
+data-test/
+*.class
+data/invoice-*.txt
+.DS_Store

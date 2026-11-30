@@ -1,0 +1,24 @@
+dezkop! — DAFTAR BARANG YANG DIJUAL
+Toko: dezkop! (Cold Brew Kopi Arabika Gayo)
+UAS Praktikum PBO Kelas A — Nabil Aulia Dika (250810701100090, Solo)
+
+File ini terkoneksi dengan database toko: data/barang.csv
+(Setiap baris di bawah = satu baris di data/barang.csv, dibaca langsung oleh aplikasi.)
+
+No | ID    | Barang                              | Harga      | Stok
+---|-------|-------------------------------------|------------|-----
+1  | DK-01 | Cold Brew Original Black 330ml      | Rp28.000   | 48
+2  | DK-02 | Cold Brew Gula Aren 330ml           | Rp32.000   | 48
+3  | DK-03 | Cold Brew Vanilla 330ml             | Rp32.000   | 48
+4  | DK-04 | Cold Brew Original Black 1L         | Rp75.000   | 24
+5  | DK-05 | Cold Brew Gula Aren 1L              | Rp85.000   | 24
+6  | DK-06 | Cold Brew Vanilla 1L                | Rp85.000   | 24
+7  | DK-07 | Variety Pack 12x330ml               | Rp299.000  | 12
+8  | DK-08 | Paket Ngopi Bareng 6x330ml          | Rp159.000  | 12
+
+Keterangan:
+- Semua varian memakai biji Arabika Gayo, diseduh cold brew 18 jam.
+- DK-07 berisi 4x Original Black + 4x Gula Aren + 4x Vanilla (12 kaleng).
+- DK-08 berisi 6 kaleng mix 3 rasa.
+- Harga dan stok di atas sama dengan isi data/barang.csv (database toko).
+- Link GitHub (source code): https://github.com/dezzorigin/dezkop
