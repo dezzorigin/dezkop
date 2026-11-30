@@ -4,7 +4,7 @@ package dezkop;
  * Akun Admin dezkop! — pengelola toko.
  *
  * <p>Admin dapat menambah, menghapus, dan mengubah barang, serta melihat
- * dan menerima transaksi pelanggan. Sesuai class diagram UAS, box Admin
+ * dan menerima transaksi pelanggan. Sesuai class diagram, box Admin
  * hanya berisi nama (tanpa atribut tambahan).</p>
  *
  * @author Nabil Aulia Dika (solo)
