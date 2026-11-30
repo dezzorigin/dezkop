@@ -3,7 +3,7 @@ package dezkop;
 /**
  * Akun pengguna dezkop! — kelas induk (parent) dari {@link Admin} dan {@link Customer}.
  *
- * <p>Sesuai class diagram UAS: field {@code id : String}. Ditambah {@code username},
+ * <p>Sesuai class diagram: field {@code id : String}. Ditambah {@code username},
  * {@code password} dan {@code nama} agar login bisa berjalan, serta method abstrak
  * {@link #getPeran()} sebagai contoh polymorphism (Admin dan Customer
  * mengimplementasikannya secara berbeda).</p>
@@ -19,7 +19,7 @@ public abstract class Akun implements Ringkasan {
     /** Username untuk login (unik). */
     protected String username;
 
-    /** Password login (disimpan apa adanya untuk keperluan UAS). */
+    /** Password login (disimpan apa adanya untuk keperluan demo). */
     protected String password;
 
     /** Nama tampilan akun. */
