@@ -3,7 +3,7 @@ package dezkop;
 /**
  * Driver — kelas abstrak pengendali alur aplikasi.
  *
- * <p>Sesuai class diagram UAS, Driver adalah parent dari {@link AdminDriver}
+ * <p>Sesuai class diagram, Driver adalah parent dari {@link AdminDriver}
  * dan {@link CustomerDriver}. Method abstrak {@link #jalankan()} dijalankan
  * berbeda oleh tiap subclass: AdminDriver membuka panel admin, CustomerDriver
  * membuka katalog toko (polymorphism).</p>
