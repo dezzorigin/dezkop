@@ -48,7 +48,7 @@ public class LoginFrame extends JFrame {
     public LoginFrame(Consumer<Akun> saatSukses) {
         super("dezkop! — Login");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        setSize(560, 720);
+        setSize(560, 690);
         setLocationRelativeTo(null);
         setResizable(false);
 
@@ -75,6 +75,51 @@ public class LoginFrame extends JFrame {
         brand.add(logo);
         brand.add(Box.createVerticalStrut(6));
         brand.add(tagline);
+
+        // Garis oranye + 3 chip varian (isi ruang kosong + preview katalog).
+        brand.add(Box.createVerticalStrut(14));
+        JPanel garis = new JPanel();
+        garis.setBackground(Tema.ORANGE);
+        garis.setMaximumSize(new Dimension(Integer.MAX_VALUE, 2));
+        garis.setAlignmentX(LEFT_ALIGNMENT);
+        brand.add(garis);
+        brand.add(Box.createVerticalStrut(12));
+
+        JPanel varian = new JPanel(new FlowLayout(FlowLayout.LEFT, 8, 0));
+        varian.setBackground(Tema.INK);
+        varian.setAlignmentX(LEFT_ALIGNMENT);
+        String[][] daftarVarian = {
+            {"ORIGINAL BLACK", "Rp28.000"},
+            {"GULA AREN", "Rp32.000"},
+            {"VANILLA", "Rp32.000"},
+        };
+        for (String[] item : daftarVarian) {
+            JPanel chip = new JPanel();
+            chip.setLayout(new BoxLayout(chip, BoxLayout.Y_AXIS));
+            chip.setBackground(Tema.INK);
+            chip.setBorder(BorderFactory.createCompoundBorder(
+                    BorderFactory.createLineBorder(new Color(0x3A, 0x35, 0x2E)),
+                    BorderFactory.createEmptyBorder(8, 10, 8, 10)));
+            JLabel nama = new JLabel(item[0]);
+            nama.setFont(Tema.FONT_MONO);
+            nama.setForeground(new Color(0xF5, 0xEF, 0xE6));
+            JLabel harga = new JLabel(item[1]);
+            harga.setFont(Tema.FONT_MONO);
+            harga.setForeground(Tema.ORANGE);
+            chip.add(nama);
+            chip.add(Box.createVerticalStrut(2));
+            chip.add(harga);
+            varian.add(chip);
+        }
+        brand.add(varian);
+
+        JLabel spek = new JLabel("BATCH 01  •  48 KALENG / VARIAN  •  KIRIM DARI BANDA ACEH");
+        spek.setFont(Tema.FONT_MONO);
+        spek.setForeground(new Color(0x9A, 0x93, 0x88));
+        spek.setAlignmentX(LEFT_ALIGNMENT);
+        brand.add(Box.createVerticalStrut(10));
+        brand.add(spek);
+
         utama.add(brand, BorderLayout.CENTER);
 
         // Form login.
