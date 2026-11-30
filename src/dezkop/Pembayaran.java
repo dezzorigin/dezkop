@@ -3,7 +3,7 @@ package dezkop;
 /**
  * Pembayaran — kelas abstrak metode pembayaran.
  *
- * <p>Sesuai class diagram UAS: {@code id : String}, parent dari
+ * <p>Sesuai class diagram: {@code id : String}, parent dari
  * {@link QRIS}, {@link Bank}, dan {@link COD}. Method abstrak
  * {@link #bayar(double)} diimplementasikan berbeda oleh tiap subclass
  * (polymorphism): QRIS memproses kode QR, Bank memproses transfer,
