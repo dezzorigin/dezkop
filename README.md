@@ -156,3 +156,9 @@ Smoke test memakai folder `data-test/` terpisah agar tidak mengotori data toko.
 
 - Versi **website** dezkop! (di sanalah 3D/WebGL bisa hidup) masih dalam rencana.
 - Password demo di atas hanya untuk demo; ganti sebelum dipakai serius.
+
+## FAQ
+
+**Apakah datanya tersimpan permanen?**
+
+Ya — semua data toko (barang, akun, transaksi, invoice) tersimpan sebagai file CSV di folder `data/` dan dibaca/tulis otomatis oleh aplikasi.
