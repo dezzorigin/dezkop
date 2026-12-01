@@ -146,6 +146,12 @@ java -cp out dezkop.SmokeTest   # 29 tes, semua harus LULUS, exit code 0
 
 Smoke test memakai folder `data-test/` terpisah agar tidak mengotori data toko.
 
+## Cara berkontribusi
+
+1. Fork repo ini, buat branch dari `main` (`git checkout -b nama-fitur`).
+2. Ubah kode secukupnya, lalu jalankan smoke test (`java -cp out dezkop.SmokeTest` — 29 tes harus lulus).
+3. Buka pull request ke `main` dengan penjelasan singkat tentang perubahanmu.
+
 ## Catatan
 
 - Versi **website** dezkop! (di sanalah 3D/WebGL bisa hidup) masih dalam rencana.
